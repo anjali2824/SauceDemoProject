@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Automation Suite">
+
+    <listeners>
+        <listener class-name="com.qentelli.CodeStructureDemo.listeners.TestListener"/>
+    </listeners>
+
+    <test name="Scenario Flow">
+        <classes>
+            <class name="com.qentelli.CodeStructureDemo.tests.LoginTest"/>
+            <class name="com.qentelli.CodeStructureDemo.tests.ProductTest"/>
+            
+        </classes>
+    </test>
+
+</suite>
